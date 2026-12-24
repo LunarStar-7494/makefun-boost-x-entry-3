@@ -18,3 +18,6 @@ for (const url of data.posts) {
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "posts.json"), JSON.stringify(data, null, 2) + "\n");
 console.log(`Validated ${data.posts.length} posts`);
+for (const url of data.posts) {
+  console.log(url.split("/").pop());
+}
